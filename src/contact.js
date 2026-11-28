@@ -48,5 +48,5 @@ export default function contactPage () {
 
   link.append(linkPosition, linkNumber, linkEmail);
 
-  content.append(contacts)
+  content.append(contacts, mario, link)
 };
